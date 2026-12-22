@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gentle Help · The Vanishing Mind</title>
+<style>
+:root{--bg:#f7f3ee;--card:#fffdf9;--ink:#2f2a26;--soft:#6b625a;--line:#e6ddd2;--accent:#7a6a9b;--accent-soft:#ece6f4;--warm:#b5835a;--warm-soft:#f5e9dd;--no:#9a5b5b}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--bg:#1d1a18;--card:#262220;--ink:#efe8e1;--soft:#b3a99f;--line:#3a3430;--accent:#b8a7dc;--accent-soft:#332c40;--warm:#d9a57a;--warm-soft:#3a2e24;--no:#d49a9a}}
+:root[data-theme="dark"]{--bg:#1d1a18;--card:#262220;--ink:#efe8e1;--soft:#b3a99f;--line:#3a3430;--accent:#b8a7dc;--accent-soft:#332c40;--warm:#d9a57a;--warm-soft:#3a2e24;--no:#d49a9a}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Georgia,"Iowan Old Style","Palatino Linotype",serif;line-height:1.6;font-size:18px}
+.wrap{max-width:680px;margin:0 auto;padding:28px 16px 64px}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+<p style="margin:0 0 6px;font-family:system-ui,sans-serif;font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--accent)">The Vanishing Mind</p>
+<h1 style="margin:0 0 10px;font-size:30px;line-height:1.2;font-weight:normal">Gentle help</h1>
+<p style="margin:0 0 20px;color:var(--soft)">A calm screen for the person you care for, and kind words for the moments that are hardest.</p>
+<nav style="display:flex;gap:10px;flex-wrap:wrap">
+<a href="#today" style="flex:1;min-width:140px;text-align:center;padding:14px;border-radius:12px;background:var(--accent);color:#fff;text-decoration:none;font-family:system-ui,sans-serif;font-size:17px">Today</a>
+<a href="#words" style="flex:1;min-width:140px;text-align:center;padding:14px;border-radius:12px;background:var(--warm-soft);color:var(--warm);text-decoration:none;font-family:system-ui,sans-serif;font-size:17px">What do I say when…</a>
+</nav>
+</header>
+
+<style>
+section{margin-top:40px;scroll-margin-top:16px}
+h2{font-size:14px;font-family:system-ui,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--soft);font-weight:600;margin:0 0 14px}
+.today{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:28px 20px;text-align:center}
+.part{font-size:22px;color:var(--accent);margin:0}
+.clock{font-size:64px;line-height:1.1;margin:6px 0;font-family:system-ui,sans-serif;font-weight:300;letter-spacing:.02em}
+.day{font-size:30px;margin:0}
+.date{font-size:22px;color:var(--soft);margin:2px 0 0}
+.note{margin-top:24px;padding-top:20px;border-top:1px solid var(--line)}
+.note label{display:block;font-family:system-ui,sans-serif;font-size:14px;color:var(--soft);margin-bottom:8px}
+.note textarea{width:100%;font:inherit;font-size:24px;text-align:center;padding:12px;border:1px solid var(--line);border-radius:12px;background:var(--bg);color:var(--ink);resize:vertical;min-height:90px}
+.hint{font-family:system-ui,sans-serif;font-size:14px;color:var(--soft);margin:10px 0 0}
+</style>
+<section id="today">
+<h2>Today</h2>
+<div class="today">
+<p class="part" id="part">Hello</p>
+<p class="clock" id="clock">&nbsp;</p>
+<p class="day" id="day">Today</p>
+<p class="date" id="date">Open this on your phone to see the time and date.</p>
+<div class="note">
+<label for="plan">What's happening today</label>
+<textarea id="plan" placeholder="Riya visits at 4. Lunch is dal and rice."></textarea>
+<p class="hint">Write one or two short lines. They stay only on this phone.</p>
+</div>
+</div>
+<p class="hint" style="text-align:center">Leave this screen open beside them, where they can see it.</p>
+</section>
+
+<style>
+details{background:var(--card);border:1px solid var(--line);border-radius:14px;margin-bottom:12px;overflow:hidden}
+summary{cursor:pointer;list-style:none;padding:18px 20px;font-size:20px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";float:right;color:var(--soft);font-family:system-ui,sans-serif}
+details[open] summary::after{content:"–"}
+.body{padding:0 20px 18px}
+.body p{margin:0 0 12px}
+.say{background:var(--accent-soft);border-radius:10px;padding:12px 14px;margin:0 0 12px;font-style:italic}
+.lbl{display:block;font-family:system-ui,sans-serif;font-size:12px;letter-spacing:.06em;text-transform:uppercase;font-style:normal;margin-bottom:4px;color:var(--accent)}
+.avoid{border-left:3px solid var(--no);padding:2px 0 2px 12px;color:var(--soft)}
+.avoid .lbl{color:var(--no)}
+</style>
+<section id="words">
+<h2>What do I say when…</h2>
+
+<details>
+<summary>…they ask for someone who has died</summary>
+<div class="body">
+<p>Hearing the news again can feel like hearing it for the first time. What they usually need is the person's presence, not the facts.</p>
+<p class="say"><span class="lbl">Try saying</span>"You're thinking about Ma. Tell me about her. What was she like?"</p>
+<p>Let them talk. Look at an old photo together if it brings comfort.</p>
+<p class="avoid"><span class="lbl">Try to avoid</span>"She died years ago, remember?"</p>
+</div>
+</details>
+
+<details>
+<summary>…they say "I want to go home"</summary>
+<div class="body">
+<p>Even at home, "home" often means a feeling of safety, or a time when life made sense.</p>
+<p class="say"><span class="lbl">Try saying</span>"You miss home. What do you love most about it?"</p>
+<p>Then offer something comforting: tea, a short walk, a song they know.</p>
+<p class="avoid"><span class="lbl">Try to avoid</span>"You are home. This is your house."</p>
+</div>
+</details>
+
+<details>
+<summary>…they ask the same question again</summary>
+<div class="body">
+<p>For them, it really is the first time they've asked.</p>
+<p class="say"><span class="lbl">Try saying</span>Answer it calmly, as if it were new. "We're going to the doctor at 11. I'll be with you."</p>
+<p>Write the answer on a card or on the Today screen, where they can see it.</p>
+<p class="avoid"><span class="lbl">Try to avoid</span>"I just told you."</p>
+</div>
+</details>
+
+<details>
+<summary>…they say someone has stolen their things</summary>
+<div class="body">
+<p>Losing things is frightening, and blaming someone can feel easier than not knowing.</p>
+<p class="say"><span class="lbl">Try saying</span>"That's upsetting. Let's look for it together."</p>
+<p>Keep a spare of what goes missing often, like glasses, a purse or keys.</p>
+<p class="avoid"><span class="lbl">Try to avoid</span>Defending yourself or arguing about who took it.</p>
+</div>
+</details>
+
+<details>
+<summary>…they don't recognise you</summary>
+<div class="body">
+<p>It hurts. It is the illness, and it isn't a measure of their love.</p>
+<p class="say"><span class="lbl">Try saying</span>"Hello, it's me, your daughter. I've come to sit with you."</p>
+<p>Speak warmly and simply. Recognition can come back later, even the same day.</p>
+<p class="avoid"><span class="lbl">Try to avoid</span>"Don't you know who I am?"</p>
+</div>
+</details>
+
+<details>
+<summary>…they become restless in the evening</summary>
+<div class="body">
+<p>Many people grow confused or anxious as the light fades.</p>
+<p class="say"><span class="lbl">Try saying</span>"I'm right here. Let's sit together for a while."</p>
+<p>Turn the lights on before dusk, lower the noise, and play music they've known a long time.</p>
+<p class="avoid"><span class="lbl">Try to avoid</span>Busy rooms, loud TV, and new faces late in the day.</p>
+</div>
+</details>
+
+<details>
+<summary>…they refuse to bathe, eat or take medicine</summary>
+<div class="body">
+<p>A "no" now is often a "yes" in half an hour.</p>
+<p class="say"><span class="lbl">Try saying</span>"Would you like the blue towel or the white one?"</p>
+<p>Offer small choices, one step at a time, and try again later.</p>
+<p class="avoid"><span class="lbl">Try to avoid</span>Insisting in the moment, or explaining at length why it matters.</p>
+</div>
+</details>
+
+<details>
+<summary>…they're frightened, or see things that aren't there</summary>
+<div class="body">
+<p>What they see feels completely real to them.</p>
+<p class="say"><span class="lbl">Try saying</span>"I can see that's frightening. I'm here, and you're safe."</p>
+<p>Check for shadows, reflections or dim light that may be confusing them. If this starts suddenly, call their doctor, since an infection or a new medicine can cause it.</p>
+<p class="avoid"><span class="lbl">Try to avoid</span>"There's nothing there."</p>
+</div>
+</details>
+
+<details>
+<summary>…you have nothing left to give</summary>
+<div class="body">
+<p>You are doing one of the hardest things a person can do. Tiredness, anger and guilt are all part of it, and none of them make you a bad carer.</p>
+<p class="say"><span class="lbl">Try saying, to yourself</span>"It's the illness, not them, and not me."</p>
+<p>Ask one person for one small thing today, even if it's only a phone call.</p>
+</div>
+</details>
+
+<p class="hint" style="margin-top:20px">These words come from lived experience as a caregiver. They are not medical advice. If anything changes suddenly, please call their doctor.</p>
+</section>
+
+<footer style="margin-top:48px;text-align:center;font-family:system-ui,sans-serif;font-size:14px;color:var(--soft)">
+<p style="margin:0">From <a href="https://thevanishingmind.substack.com/" style="color:var(--accent)">The Vanishing Mind</a></p>
+</footer>
+</div>
+
+<script>
+(function(){
+  var days=["Sunday","Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"];
+  var months=["January","February","March","April","May","June","July","August","September","October","November","December"];
+  function tick(){
+    var d=new Date(),h=d.getHours(),m=d.getMinutes();
+    var part=h<5?"It is night":h<12?"Good morning":h<17?"Good afternoon":h<21?"Good evening":"It is night";
+    var h12=h%12||12;
+    document.getElementById("part").textContent=part;
+    document.getElementById("clock").textContent=h12+":"+(m<10?"0":"")+m+" "+(h<12?"AM":"PM");
+    document.getElementById("day").textContent=days[d.getDay()];
+    document.getElementById("date").textContent=d.getDate()+" "+months[d.getMonth()]+" "+d.getFullYear();
+  }
+  tick();setInterval(tick,15000);
+  var t=document.getElementById("plan");
+  try{t.value=localStorage.getItem("tvm-today")||"";t.addEventListener("input",function(){localStorage.setItem("tvm-today",t.value)});}catch(e){}
+})();
+</script>
+</body>
+</html>
