@@ -1,0 +1,14 @@
+{
+  "name": "Gentle Help · The Vanishing Mind",
+  "short_name": "Gentle Help",
+  "description": "A calm Today screen and kind words for dementia caregivers.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f7f3ee",
+  "theme_color": "#7a6a9b",
+  "icons": [
+    {"src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable"},
+    {"src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable"}
+  ]
+}

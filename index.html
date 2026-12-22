@@ -4,6 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Gentle Help · The Vanishing Mind</title>
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#7a6a9b">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Gentle Help">
 <style>
 :root{--bg:#f7f3ee;--card:#fffdf9;--ink:#2f2a26;--soft:#6b625a;--line:#e6ddd2;--accent:#7a6a9b;--accent-soft:#ece6f4;--warm:#b5835a;--warm-soft:#f5e9dd;--no:#9a5b5b}
 @media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--bg:#1d1a18;--card:#262220;--ink:#efe8e1;--soft:#b3a99f;--line:#3a3430;--accent:#b8a7dc;--accent-soft:#332c40;--warm:#d9a57a;--warm-soft:#3a2e24;--no:#d49a9a}}
@@ -182,6 +188,7 @@ details[open] summary::after{content:"–"}
     document.getElementById("date").textContent=d.getDate()+" "+months[d.getMonth()]+" "+d.getFullYear();
   }
   tick();setInterval(tick,15000);
+  if("serviceWorker" in navigator){navigator.serviceWorker.register("sw.js").catch(function(){});}
   var t=document.getElementById("plan");
   try{t.value=localStorage.getItem("tvm-today")||"";t.addEventListener("input",function(){localStorage.setItem("tvm-today",t.value)});}catch(e){}
 })();
